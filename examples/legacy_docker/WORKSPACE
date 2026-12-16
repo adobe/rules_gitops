@@ -69,8 +69,8 @@ load(
 
 container_pull(
     name = "alpine_linux_amd64",
-    digest = "sha256:954b378c375d852eb3c63ab88978f640b4348b01c1b3456a024a81536dafbbf4",
+    digest = "sha256:4982316723c1242097cdb63f1362899011d8f95168da8a619a774453b7d9e1c1",
     registry = "index.docker.io",
     repository = "library/alpine",
-    tag = "3.8",
+    tag = "3.25",
 )
